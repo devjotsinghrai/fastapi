@@ -1,0 +1,58 @@
+# Virtual Environment
+
+venv/
+.venv/
+
+# Python cache
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Environment variables
+
+.env
+.env.*
+
+# IDE files
+
+.vscode/
+.idea/
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Test and coverage
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build files
+
+build/
+dist/
+*.egg-info/
+
+# Logs
+
+*.log
+
+# SQLite databases
+
+*.db
+*.sqlite3
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# MyPy
+
+.mypy_cache/
+
+# FastAPI temporary files
+
+*.pid
